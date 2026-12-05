@@ -1,0 +1,19 @@
+{
+  "name": "rcc-voucher-pro",
+  "version": "1.1.0",
+  "private": true,
+  "description": "RCC Voucher Pro Android app",
+  "scripts": {
+    "build": "node -e \"console.log('RCC Voucher Pro web assets ready')\"",
+    "cap:add:android": "npx cap add android",
+    "cap:sync": "npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.2.1",
+    "@capacitor/core": "^6.2.1",
+    "@kduma-autoid/capacitor-bluetooth-printer": "^0.2.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.2.1"
+  }
+}

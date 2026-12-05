@@ -1,0 +1,6 @@
+{
+  "appId": "com.rcc.voucherpro",
+  "appName": "RCC Voucher Pro",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
